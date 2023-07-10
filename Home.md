@@ -9,6 +9,7 @@
 
       2. ESP 8266, running ESP Easy.
 `<Install ESP EASY on Node MCU>`
+firmware: ESP_Easy_mega_20230623_normal_ESP8266_4M1M.bin
 
 <img src="https://github.com/Fruityski/Live-Power-Usage/assets/41670430/86577574-6274-4622-a10b-48a41db84859" width="900" height="390">
 
